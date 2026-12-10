@@ -1,0 +1,125 @@
+[
+ {
+  "category": "Direct factual",
+  "question": "What is the annual tuition fee for B.Tech?",
+  "expected_answer": "INR 1,50,000",
+  "keywords": [
+   "1,50,000"
+  ],
+  "expected_rows": [
+   9
+  ]
+ },
+ {
+  "category": "Direct factual",
+  "question": "What are the library timings?",
+  "expected_answer": "8:00 AM to 10:00 PM, Monday to Saturday",
+  "keywords": [
+   "8:00",
+   "10:00"
+  ],
+  "expected_rows": [
+   18
+  ]
+ },
+ {
+  "category": "Direct factual",
+  "question": "What is the minimum attendance requirement?",
+  "expected_answer": "75 percent",
+  "keywords": [
+   "75"
+  ],
+  "expected_rows": [
+   21
+  ]
+ },
+ {
+  "category": "Paraphrased",
+  "question": "How much does it cost to stay in the dorms for a year?",
+  "expected_answer": "INR 75,000 including meals",
+  "keywords": [
+   "75,000"
+  ],
+  "expected_rows": [
+   16
+  ]
+ },
+ {
+  "category": "Paraphrased",
+  "question": "By what time do I have to be back in my hostel at night?",
+  "expected_answer": "9:30 PM",
+  "keywords": [
+   "9:30"
+  ],
+  "expected_rows": [
+   17
+  ]
+ },
+ {
+  "category": "Paraphrased",
+  "question": "What penalty applies if I give back a borrowed book after the due date?",
+  "expected_answer": "INR 5 per book per day",
+  "keywords": [
+   "5"
+  ],
+  "expected_rows": [
+   20
+  ]
+ },
+ {
+  "category": "Multiple records",
+  "question": "Compare the annual tuition fees for BBA and MBA.",
+  "expected_answer": "BBA INR 90,000; MBA INR 2,10,000",
+  "keywords": [
+   "90,000",
+   "2,10,000"
+  ],
+  "expected_rows": [
+   10,
+   11
+  ]
+ },
+ {
+  "category": "Multiple records",
+  "question": "How long are the B.Tech and MBA programmes?",
+  "expected_answer": "B.Tech four years; MBA two years",
+  "keywords": [
+   "four",
+   "two"
+  ],
+  "expected_rows": [
+   7,
+   8
+  ]
+ },
+ {
+  "category": "Missing information",
+  "question": "What is the annual tuition fee for B.Sc. Data Science?",
+  "expected_answer": "I could not find this information in the provided dataset.",
+  "expect_fallback": true
+ },
+ {
+  "category": "Missing information",
+  "question": "What was the highest placement salary last year?",
+  "expected_answer": "I could not find this information in the provided dataset.",
+  "expect_fallback": true
+ },
+ {
+  "category": "Out of dataset",
+  "question": "What is the capital of France?",
+  "expected_answer": "I could not find this information in the provided dataset.",
+  "expect_fallback": true
+ },
+ {
+  "category": "Out of dataset",
+  "question": "Who wrote the play Hamlet?",
+  "expected_answer": "I could not find this information in the provided dataset.",
+  "expect_fallback": true
+ },
+ {
+  "category": "Ambiguous",
+  "question": "What is the fee?",
+  "expected_answer": "A refusal, or the different fees with their sources",
+  "ambiguous": true
+ }
+]

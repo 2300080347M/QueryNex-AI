@@ -1,0 +1,200 @@
+[
+ {
+  "category": "Admissions",
+  "question": "What is the last date to apply for undergraduate admission?",
+  "answer": "Applications for undergraduate programmes close on 31 May 2027.",
+  "department": "Admissions Office"
+ },
+ {
+  "category": "Admissions",
+  "question": "What documents are required for admission?",
+  "answer": "You need the Class 10 and Class 12 mark sheets, a transfer certificate, a government photo ID and four passport-size photographs.",
+  "department": "Admissions Office"
+ },
+ {
+  "category": "Admissions",
+  "question": "What is the minimum eligibility for B.Tech?",
+  "answer": "B.Tech applicants need at least 60 percent aggregate in Physics, Chemistry and Mathematics in Class 12.",
+  "department": "Admissions Office"
+ },
+ {
+  "category": "Admissions",
+  "question": "Is there an application fee?",
+  "answer": "The application fee is INR 1,000 and is non-refundable.",
+  "department": "Admissions Office"
+ },
+ {
+  "category": "Programs",
+  "question": "Which undergraduate programmes are offered?",
+  "answer": "The institute offers B.Tech in Computer Science, B.Tech in Electronics, B.Tech in Mechanical Engineering, BBA and B.Sc. Data Science.",
+  "department": ""
+ },
+ {
+  "category": "Programs",
+  "question": "Which postgraduate programmes are offered?",
+  "answer": "The institute offers M.Tech in Computer Science, MBA and M.Sc. Data Science.",
+  "department": ""
+ },
+ {
+  "category": "Programs",
+  "question": "How long is the B.Tech programme?",
+  "answer": "The B.Tech programme lasts four years, divided into eight semesters.",
+  "department": "Academics"
+ },
+ {
+  "category": "Programs",
+  "question": "How long is the MBA programme?",
+  "answer": "The MBA programme lasts two years, divided into four semesters.",
+  "department": "Academics"
+ },
+ {
+  "category": "Fees",
+  "question": "What is the annual tuition fee for B.Tech?",
+  "answer": "The annual tuition fee for B.Tech is INR 1,50,000.",
+  "department": "Accounts"
+ },
+ {
+  "category": "Fees",
+  "question": "What is the annual tuition fee for BBA?",
+  "answer": "The annual tuition fee for BBA is INR 90,000.",
+  "department": "Accounts"
+ },
+ {
+  "category": "Fees",
+  "question": "What is the annual tuition fee for MBA?",
+  "answer": "The annual tuition fee for MBA is INR 2,10,000.",
+  "department": "Accounts"
+ },
+ {
+  "category": "Fees",
+  "question": "Can tuition fees be paid in instalments?",
+  "answer": "Yes, tuition fees can be paid in two instalments, one at the start of each semester.",
+  "department": "Accounts"
+ },
+ {
+  "category": "Scholarships",
+  "question": "Are merit scholarships available?",
+  "answer": "Students scoring 90 percent or above in Class 12 receive a 25 percent tuition fee waiver in the first year.",
+  "department": "Accounts"
+ },
+ {
+  "category": "Scholarships",
+  "question": "Is there financial aid for low-income families?",
+  "answer": "Students whose annual family income is below INR 3,00,000 can apply for need-based aid of up to INR 40,000 per year.",
+  "department": "Student Welfare"
+ },
+ {
+  "category": "Hostel",
+  "question": "Is hostel accommodation available?",
+  "answer": "Separate hostels for men and women are available on campus.",
+  "department": "Hostel Office"
+ },
+ {
+  "category": "Hostel",
+  "question": "What is the annual hostel fee?",
+  "answer": "The annual hostel fee is INR 75,000, including meals.",
+  "department": "Hostel Office"
+ },
+ {
+  "category": "Hostel",
+  "question": "What are the hostel curfew timings?",
+  "answer": "Hostel residents must return by 9:30 PM.",
+  "department": "Hostel Office"
+ },
+ {
+  "category": "Library",
+  "question": "What are the library timings?",
+  "answer": "The central library is open from 8:00 AM to 10:00 PM, Monday to Saturday.",
+  "department": "Library"
+ },
+ {
+  "category": "Library",
+  "question": "How many books can a student borrow?",
+  "answer": "Undergraduate students can borrow up to 4 books for 14 days.",
+  "department": "Library"
+ },
+ {
+  "category": "Library",
+  "question": "What is the fine for returning a book late?",
+  "answer": "The late return fine is INR 5 per book per day.",
+  "department": "Library"
+ },
+ {
+  "category": "Academics",
+  "question": "What is the minimum attendance requirement?",
+  "answer": "Students need at least 75 percent attendance in each course to sit for the end-semester examination.",
+  "department": "Academics"
+ },
+ {
+  "category": "Academics",
+  "question": "When does the academic year begin?",
+  "answer": "The academic year begins on 1 August.",
+  "department": "Academics"
+ },
+ {
+  "category": "Academics",
+  "question": "How can I get a transcript?",
+  "answer": "Apply for a transcript through the student portal; it is issued within 7 working days.",
+  "department": "Examination Cell"
+ },
+ {
+  "category": "Examinations",
+  "question": "How can I apply for revaluation of an answer sheet?",
+  "answer": "Submit a revaluation request on the student portal within 10 days of the result, with a fee of INR 500 per paper.",
+  "department": "Examination Cell"
+ },
+ {
+  "category": "Placements",
+  "question": "Does the college have a placement cell?",
+  "answer": "Yes, the Training and Placement Cell organises campus recruitment from the sixth semester onwards.",
+  "department": "Placement Cell"
+ },
+ {
+  "category": "Placements",
+  "question": "Are internships mandatory?",
+  "answer": "B.Tech students must complete an internship of at least eight weeks before the final year.",
+  "department": "Placement Cell"
+ },
+ {
+  "category": "Campus",
+  "question": "Is there a college bus service?",
+  "answer": "College buses run on six routes across the city.",
+  "department": "Transport Office"
+ },
+ {
+  "category": "Campus",
+  "question": "What sports facilities are available?",
+  "answer": "The campus has a cricket ground, a football field, two basketball courts and an indoor badminton hall.",
+  "department": "Sports Department"
+ },
+ {
+  "category": "Campus",
+  "question": "Is Wi-Fi available on campus?",
+  "answer": "Free Wi-Fi is available in academic blocks, the library and hostels.",
+  "department": "IT Services"
+ },
+ {
+  "category": "Campus",
+  "question": "Is there a medical facility on campus?",
+  "answer": "A health centre with a nurse is open all day, and a doctor visits from 4 PM to 6 PM on weekdays.",
+  "department": ""
+ },
+ {
+  "category": "Contact",
+  "question": "How do I contact the admissions office?",
+  "answer": "Email admissions@greenfield.example or visit Room 101 of the Administration Block.",
+  "department": "Admissions Office"
+ },
+ {
+  "category": "Fees",
+  "question": "What is the annual tuition fee for B.Tech?",
+  "answer": "The annual tuition fee for B.Tech is INR 1,50,000.",
+  "department": "Accounts"
+ },
+ {
+  "category": "Library",
+  "question": "What are the library timings?",
+  "answer": "The central library is open from 8:00 AM to 10:00 PM, Monday to Saturday.",
+  "department": "Library"
+ }
+]
