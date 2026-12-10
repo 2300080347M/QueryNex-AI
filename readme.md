@@ -1,4 +1,4 @@
-# DataMind AI – RAG-Based Dataset Question Answering System
+# QueryNex AI – Intelligent RAG-Based Question Answering System
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Frontend-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
@@ -13,7 +13,7 @@
 
 Try the deployed DataMind AI application:
 
-**[Launch DataMind AI – Live Streamlit App](https://datamind-ai-rag-chatbot-kudgngavnetry64bmpnv29.streamlit.app/)**
+**[QueryNex AI AI – Live Streamlit App](https://datamind-ai-rag-chatbot-kudgngavnetry64bmpnv29.streamlit.app/)**
 
 The application is hosted on Streamlit Community Cloud. Open the link to access the deployed interface. Availability and live LLM functionality may depend on the deployment configuration and the availability of the configured Groq model/API.
 
