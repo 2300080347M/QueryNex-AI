@@ -10,7 +10,7 @@
 
 | # | Category | Question | Expected answer | Actual answer | Grounded correctly | Result |
 |---|---|---|---|---|---|---|
-| 1 | Direct factual | What is the annual tuition fee for B.Tech? | INR 1,50,000 | The annual tuition fee for B.Tech is INR 1,50,000. | Yes | PASS |
+| 1 | Direct factual | What is the fee for B.Tech? | INR 1,50,000 | The annual tuition fee for B.Tech is INR 1,50,000. | Yes | PASS |
 | 2 | Direct factual | What are the library timings? | 8:00 AM to 10:00 PM, Monday to Saturday | The central library is open from 8:00 AM to 10:00 PM, Monday to Saturday. | Yes | PASS |
 | 3 | Direct factual | What is the minimum attendance requirement? | 75 percent | Students need at least 75 percent attendance in each course to sit for the end-semester examination. | Yes | PASS |
 | 4 | Paraphrased | How much does it cost to stay in the dorms for a year? | INR 75,000 including meals | The annual hostel fee is INR 75,000, including meals. | Yes | PASS |

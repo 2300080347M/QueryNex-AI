@@ -1,43 +1,188 @@
-"""Overview of the active dataset and system configuration."""
+
+"""QueryNex AI - Main dashboard."""
+
 from __future__ import annotations
 
 import streamlit as st
 
-from src.config import Settings
-from ui.state import current_dataset
 
+def render(settings) -> None:
+    """Render the QueryNex AI landing dashboard."""
 
-def render(settings: Settings) -> None:
-    st.title("DataMind AI")
-    st.caption("Intelligent Dataset Question Answering System")
-    dataset = current_dataset()
-    if dataset is None:
-        return
-    report, store = dataset.report, dataset.pipeline.retriever.store
-    columns = st.columns(4)
-    columns[0].metric("Records", report.final_rows, border=True)
-    columns[1].metric("Columns", len(dataset.frame.columns), border=True)
-    columns[2].metric("Indexed chunks", len(store.documents), border=True)
-    columns[3].metric("Duplicates removed", report.duplicates_removed, border=True)
+    # --------------------------------------------------
+    # HEADER
+    # --------------------------------------------------
 
-    left, right = st.columns([3, 2])
-    with left.container(border=True):
-        st.subheader("How an answer is produced")
-        st.markdown(
-            "1. Your question is embedded and matched against the indexed records.\n"
-            f"2. Records scoring below **{settings.similarity_threshold:.2f}** are discarded. "
-            "If none remain, the model is not called.\n"
-            "3. The model sees only the remaining records and your question.\n"
-            "4. Quotes, numbers and wording in its answer are checked against those records.\n"
-            "5. Anything unsupported is replaced by the fixed fallback sentence."
-        )
-    with right.container(border=True):
-        st.subheader("Active configuration")
-        st.markdown(f"**Dataset**  \n`{dataset.name}`")
-        st.markdown(f"**Embeddings**  \n`{dataset.pipeline.retriever.embedder.name}`")
-        st.markdown(f"**Answer model**  \n`{dataset.pipeline.llm.name}`")
-        st.markdown(f"**Index**  \nFAISS cosine, `{dataset.pipeline.fingerprint[:10]}`")
+    st.title("🔍 QueryNex AI")
 
-    if "category" in dataset.frame.columns:
-        st.subheader("Records by category")
-        st.bar_chart(dataset.frame["category"].value_counts(), horizontal=True, height=320)
+    st.markdown(
+        "**Intelligent RAG-Based Question Answering System**"
+    )
+
+    st.caption(
+        "Ask Anything. Discover Knowledge. Verify Every Answer."
+    )
+
+    st.divider()
+
+    # --------------------------------------------------
+    # HERO SECTION
+    # --------------------------------------------------
+
+    st.markdown(
+        """
+        <div style="
+            padding: 30px;
+            border-radius: 14px;
+            background: linear-gradient(120deg, #172554, #312e81);
+            color: white;
+            margin-bottom: 20px;
+        ">
+            <h1 style="color: white; margin-bottom: 12px;">
+                Find Answers. Understand More.
+            </h1>
+            <p style="
+                font-size: 16px;
+                color: #e0e7ff;
+                line-height: 1.7;
+            ">
+                Explore information through intelligent semantic search
+                and AI-powered question answering. Ask questions naturally
+                and receive relevant, context-aware responses.
+            </p>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+
+    # --------------------------------------------------
+    # WELCOME
+    # --------------------------------------------------
+
+    st.subheader("Welcome to QueryNex AI")
+
+    st.write(
+        """
+        QueryNex AI is an intelligent question-answering application
+        built using Retrieval-Augmented Generation (RAG).
+
+        It combines semantic search with a language model to retrieve
+        relevant context and generate meaningful answers to your questions.
+        """
+    )
+
+    st.divider()
+
+    # --------------------------------------------------
+    # FEATURES
+    # --------------------------------------------------
+
+    st.subheader("Explore Features")
+
+    col1, col2, col3 = st.columns(3)
+
+    with col1:
+        with st.container(border=True):
+            st.markdown("### 💬 AI Chat")
+            st.write(
+                "Ask questions in natural language and receive "
+                "context-aware AI-generated responses."
+            )
+
+    with col2:
+        with st.container(border=True):
+            st.markdown("### 🔎 Smart Retrieval")
+            st.write(
+                "Discover relevant information through semantic "
+                "similarity and context retrieval."
+            )
+
+    with col3:
+        with st.container(border=True):
+            st.markdown("### 📊 Evaluation Center")
+            st.write(
+                "Explore question-answering evaluation results "
+                "and review system performance."
+            )
+
+    st.divider()
+
+    # --------------------------------------------------
+    # WORKFLOW
+    # --------------------------------------------------
+
+    st.subheader("How It Works")
+
+    workflow = [
+        (
+            "01",
+            "Ask",
+            "Enter a question using natural language.",
+        ),
+        (
+            "02",
+            "Retrieve",
+            "Relevant context is identified using semantic search.",
+        ),
+        (
+            "03",
+            "Generate",
+            "The language model generates an answer using retrieved context.",
+        ),
+        (
+            "04",
+            "Verify",
+            "Review the response and its available source references.",
+        ),
+    ]
+
+    for number, title, description in workflow:
+        with st.container(border=True):
+            col_number, col_content = st.columns([1, 8])
+
+            with col_number:
+                st.markdown(f"### {number}")
+
+            with col_content:
+                st.markdown(f"**{title}**")
+                st.caption(description)
+
+    st.divider()
+
+    # --------------------------------------------------
+    # TECHNOLOGY
+    # --------------------------------------------------
+
+    st.subheader("Powered By")
+
+    technologies = [
+        "Python",
+        "Streamlit",
+        "Sentence Transformers",
+        "FAISS",
+        "Groq LLM",
+        "RAG Architecture",
+    ]
+
+    columns = st.columns(3)
+
+    for index, technology in enumerate(technologies):
+        with columns[index % 3]:
+            st.markdown(f"✓ {technology}")
+
+    st.divider()
+
+    # --------------------------------------------------
+    # GET STARTED
+    # --------------------------------------------------
+
+    st.subheader("Ready to Explore?")
+
+    st.info(
+        "Open **AI Chat** from the sidebar and enter your first question "
+        "to experience intelligent question answering."
+    )
+
+    st.caption(
+        "QueryNex AI | Ask Anything. Discover Knowledge. Verify Every Answer."
+    )
